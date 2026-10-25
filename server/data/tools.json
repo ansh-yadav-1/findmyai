@@ -1,0 +1,1882 @@
+[
+  {
+    "name": "ChatGPT",
+    "slug": "chatgpt",
+    "description": "General-purpose AI assistant for writing, coding, learning, research, and working with files and images.",
+    "websiteUrl": "https://chatgpt.com",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "writing",
+      "coding",
+      "research",
+      "data-analysis",
+      "images"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Conversational assistance",
+      "File and image analysis",
+      "Writing and coding help",
+      "Research assistance"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Claude",
+    "slug": "claude",
+    "description": "AI assistant suited to writing, analysis, coding, and working through long or complex material.",
+    "websiteUrl": "https://claude.ai",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "writing",
+      "coding",
+      "analysis",
+      "documents"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Long-form writing",
+      "Code assistance",
+      "Document analysis",
+      "Reasoning"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Google Gemini",
+    "slug": "google-gemini",
+    "description": "Google's AI assistant for multimodal tasks, research, writing, and Google ecosystem workflows.",
+    "websiteUrl": "https://gemini.google.com",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "research",
+      "writing",
+      "images",
+      "google-workspace"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Multimodal assistance",
+      "Writing and brainstorming",
+      "Research support",
+      "Google ecosystem integration"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Microsoft Copilot",
+    "slug": "microsoft-copilot",
+    "description": "AI assistant for everyday questions, web-backed tasks, and workflows across Microsoft products.",
+    "websiteUrl": "https://copilot.microsoft.com",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "productivity",
+      "research",
+      "microsoft-365"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Conversational assistance",
+      "Web-assisted answers",
+      "Microsoft ecosystem workflows"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Grok",
+    "slug": "grok",
+    "description": "Conversational AI assistant with web and X-related information features, plus creative capabilities.",
+    "websiteUrl": "https://grok.com",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "research",
+      "social-media",
+      "images",
+      "coding"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Conversational assistance",
+      "Current-information exploration",
+      "Image generation features"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "DeepSeek",
+    "slug": "deepseek",
+    "description": "AI assistant for general questions, reasoning, and coding, with developer API options.",
+    "websiteUrl": "https://chat.deepseek.com",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "reasoning",
+      "coding",
+      "open-models"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "General chat",
+      "Reasoning tasks",
+      "Coding help",
+      "Developer API available"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Perplexity",
+    "slug": "perplexity",
+    "description": "AI-powered search and research assistant designed to answer questions with source links.",
+    "websiteUrl": "https://www.perplexity.ai",
+    "category": "Research",
+    "tags": [
+      "search",
+      "research",
+      "citations",
+      "fact-checking",
+      "web"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Web research",
+      "Source-linked answers",
+      "Follow-up questions",
+      "Research workflows"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Meta AI",
+    "slug": "meta-ai",
+    "description": "Meta's AI assistant for questions, creative tasks, and experiences across supported Meta products.",
+    "websiteUrl": "https://www.meta.ai",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "images",
+      "social-media",
+      "writing"
+    ],
+    "pricing": "free",
+    "features": [
+      "Conversational assistance",
+      "Creative help",
+      "Meta ecosystem integration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Mistral Le Chat",
+    "slug": "mistral-le-chat",
+    "description": "AI assistant from Mistral for writing, research, coding, and multilingual tasks.",
+    "websiteUrl": "https://chat.mistral.ai",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "writing",
+      "coding",
+      "multilingual",
+      "research"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Conversational assistance",
+      "Writing and coding help",
+      "Multilingual tasks"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Poe",
+    "slug": "poe",
+    "description": "A platform for accessing multiple AI models and community-created bots in one place.",
+    "websiteUrl": "https://poe.com",
+    "category": "AI Assistant",
+    "tags": [
+      "multi-model",
+      "chatbot",
+      "writing",
+      "coding",
+      "bots"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Multiple AI models",
+      "Custom bots",
+      "Conversation-based workflows"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Character.AI",
+    "slug": "character-ai",
+    "description": "Interactive AI characters for conversational entertainment, roleplay, and storytelling.",
+    "websiteUrl": "https://character.ai",
+    "category": "Entertainment",
+    "tags": [
+      "roleplay",
+      "chatbot",
+      "storytelling",
+      "characters"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Character conversations",
+      "Roleplay",
+      "Interactive storytelling"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Duck.ai",
+    "slug": "duck-ai",
+    "description": "Privacy-oriented access to AI chat models through DuckDuckGo's AI chat experience.",
+    "websiteUrl": "https://duck.ai",
+    "category": "AI Assistant",
+    "tags": [
+      "chatbot",
+      "privacy",
+      "writing",
+      "questions"
+    ],
+    "pricing": "free",
+    "features": [
+      "AI chat",
+      "Privacy-oriented access"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "NotebookLM",
+    "slug": "notebooklm",
+    "description": "Research and study assistant that answers from sources you provide, such as documents and notes.",
+    "websiteUrl": "https://notebooklm.google.com",
+    "category": "Research",
+    "tags": [
+      "study",
+      "documents",
+      "summaries",
+      "research",
+      "citations"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Source-grounded answers",
+      "Document summaries",
+      "Study guides",
+      "Audio overviews"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Elicit",
+    "slug": "elicit",
+    "description": "Research assistant for finding and synthesizing information from academic papers.",
+    "websiteUrl": "https://elicit.com",
+    "category": "Research",
+    "tags": [
+      "academic",
+      "papers",
+      "literature-review",
+      "research"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Paper discovery",
+      "Literature review support",
+      "Research synthesis"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Consensus",
+    "slug": "consensus",
+    "description": "Research search engine that helps explore scientific literature and evidence-backed questions.",
+    "websiteUrl": "https://consensus.app",
+    "category": "Research",
+    "tags": [
+      "academic",
+      "science",
+      "papers",
+      "evidence",
+      "research"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Scientific paper search",
+      "Evidence summaries",
+      "Research exploration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "scite",
+    "slug": "scite",
+    "description": "Research platform for exploring scholarly citations and how papers are cited by later work.",
+    "websiteUrl": "https://scite.ai",
+    "category": "Research",
+    "tags": [
+      "academic",
+      "citations",
+      "papers",
+      "literature-review"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Citation context",
+      "Research discovery",
+      "Scholarly literature exploration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "ChatPDF",
+    "slug": "chatpdf",
+    "description": "Ask questions about uploaded PDFs and get answers grounded in document content.",
+    "websiteUrl": "https://www.chatpdf.com",
+    "category": "Research",
+    "tags": [
+      "pdf",
+      "documents",
+      "summaries",
+      "study"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "PDF question answering",
+      "Document summaries",
+      "Study support"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Humata",
+    "slug": "humata",
+    "description": "AI document assistant for asking questions about files and summarizing technical material.",
+    "websiteUrl": "https://www.humata.ai",
+    "category": "Research",
+    "tags": [
+      "documents",
+      "pdf",
+      "summaries",
+      "research"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Document Q&A",
+      "File summaries",
+      "Research assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Cursor",
+    "slug": "cursor",
+    "description": "AI-first code editor that helps developers understand codebases, edit files, and build software.",
+    "websiteUrl": "https://cursor.com",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "ide",
+      "debugging",
+      "codebase",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "AI code completion",
+      "Codebase-aware chat",
+      "Agent-assisted coding",
+      "Code editing"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "GitHub Copilot",
+    "slug": "github-copilot",
+    "description": "AI coding assistant integrated with supported editors and GitHub development workflows.",
+    "websiteUrl": "https://github.com/features/copilot",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "autocomplete",
+      "debugging",
+      "github",
+      "ide"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Code suggestions",
+      "Coding chat",
+      "Development workflow assistance"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Windsurf",
+    "slug": "windsurf",
+    "description": "AI-powered development environment designed to assist with code generation and multi-step coding tasks.",
+    "websiteUrl": "https://windsurf.com",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "ide",
+      "code-generation",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "AI-assisted coding",
+      "Codebase context",
+      "Agentic development workflows"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Replit",
+    "slug": "replit",
+    "description": "Browser-based development platform with AI assistance for building, running, and deploying apps.",
+    "websiteUrl": "https://replit.com",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "web-apps",
+      "prototyping",
+      "deployment",
+      "no-code"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Browser-based IDE",
+      "AI app building",
+      "Run and deploy projects"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Lovable",
+    "slug": "lovable",
+    "description": "AI app builder that turns natural-language product ideas into web application prototypes.",
+    "websiteUrl": "https://lovable.dev",
+    "category": "Coding",
+    "tags": [
+      "app-builder",
+      "web-development",
+      "prototyping",
+      "frontend",
+      "no-code"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-to-app generation",
+      "UI prototyping",
+      "Code-based app iteration"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "v0",
+    "slug": "v0",
+    "description": "AI tool for generating user interfaces and web application code, particularly for modern web stacks.",
+    "websiteUrl": "https://v0.dev",
+    "category": "Coding",
+    "tags": [
+      "frontend",
+      "react",
+      "ui",
+      "web-development",
+      "code-generation"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "UI generation",
+      "Frontend code assistance",
+      "Rapid prototyping"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Bolt.new",
+    "slug": "bolt-new",
+    "description": "Browser-based AI development tool for creating and iterating on web apps from prompts.",
+    "websiteUrl": "https://bolt.new",
+    "category": "Coding",
+    "tags": [
+      "app-builder",
+      "web-development",
+      "prototyping",
+      "javascript"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-based app creation",
+      "In-browser development",
+      "Rapid iteration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Codeium",
+    "slug": "codeium",
+    "description": "AI-powered coding assistance and code completion for supported developer environments.",
+    "websiteUrl": "https://codeium.com",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "autocomplete",
+      "ide",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Code completion",
+      "AI coding assistance",
+      "Editor integrations"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Sourcegraph Cody",
+    "slug": "sourcegraph-cody",
+    "description": "AI coding assistant designed to help developers understand and work with large codebases.",
+    "websiteUrl": "https://sourcegraph.com/cody",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "codebase",
+      "debugging",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Codebase questions",
+      "Code explanation",
+      "Coding assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Amazon Q Developer",
+    "slug": "amazon-q-developer",
+    "description": "AI assistant for software development and supported AWS development workflows.",
+    "websiteUrl": "https://aws.amazon.com/q/developer/",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "aws",
+      "cloud",
+      "debugging",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Code suggestions",
+      "Code explanations",
+      "AWS development assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Tabnine",
+    "slug": "tabnine",
+    "description": "AI coding assistant focused on code completion and developer productivity for teams and individuals.",
+    "websiteUrl": "https://www.tabnine.com",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "autocomplete",
+      "privacy",
+      "enterprise"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Code completion",
+      "Coding chat",
+      "Team-oriented controls"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Blackbox AI",
+    "slug": "blackbox-ai",
+    "description": "AI coding assistant for code generation, code search, and developer workflows.",
+    "websiteUrl": "https://www.blackbox.ai",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "code-generation",
+      "search",
+      "debugging"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Code generation",
+      "Code search",
+      "Coding assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "ChatGPT for Data Analysis",
+    "slug": "chatgpt-data-analysis",
+    "description": "Use ChatGPT's data analysis capabilities to inspect spreadsheets, explore datasets, and create visualizations.",
+    "websiteUrl": "https://chatgpt.com",
+    "category": "Data Analysis",
+    "tags": [
+      "csv",
+      "excel",
+      "data-analysis",
+      "visualization",
+      "python"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "File-based data analysis",
+      "Charts and summaries",
+      "Python-assisted analysis"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Julius AI",
+    "slug": "julius-ai",
+    "description": "AI data analyst for asking questions about datasets and generating charts and analysis.",
+    "websiteUrl": "https://julius.ai",
+    "category": "Data Analysis",
+    "tags": [
+      "data-analysis",
+      "csv",
+      "spreadsheets",
+      "charts",
+      "visualization"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Dataset Q&A",
+      "Chart generation",
+      "Exploratory analysis"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Power BI Copilot",
+    "slug": "power-bi-copilot",
+    "description": "AI assistance for supported Power BI workflows, including exploring data and creating report content.",
+    "websiteUrl": "https://powerbi.microsoft.com",
+    "category": "Data Analysis",
+    "tags": [
+      "power-bi",
+      "business-intelligence",
+      "dashboards",
+      "data-analysis"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Report assistance",
+      "Natural-language data exploration",
+      "Microsoft ecosystem integration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Tableau AI",
+    "slug": "tableau-ai",
+    "description": "AI capabilities within Tableau for supported analytics, data exploration, and business intelligence workflows.",
+    "websiteUrl": "https://www.tableau.com",
+    "category": "Data Analysis",
+    "tags": [
+      "tableau",
+      "business-intelligence",
+      "dashboards",
+      "data-analysis"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Analytics assistance",
+      "Data exploration",
+      "Dashboard workflows"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Rows",
+    "slug": "rows",
+    "description": "Spreadsheet platform with AI and data integrations for analysis and reporting.",
+    "websiteUrl": "https://rows.com",
+    "category": "Data Analysis",
+    "tags": [
+      "spreadsheets",
+      "data-analysis",
+      "reporting",
+      "automation"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Spreadsheet analysis",
+      "Data integrations",
+      "AI-assisted formulas"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Akkio",
+    "slug": "akkio",
+    "description": "AI platform for business data analysis, predictive modeling, and reporting workflows.",
+    "websiteUrl": "https://www.akkio.com",
+    "category": "Data Analysis",
+    "tags": [
+      "predictive-analytics",
+      "business-intelligence",
+      "machine-learning",
+      "no-code"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Predictive modeling",
+      "Business data analysis",
+      "Reporting workflows"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Midjourney",
+    "slug": "midjourney",
+    "description": "Image generation tool known for artistic and stylized visuals created from text prompts and references.",
+    "websiteUrl": "https://www.midjourney.com",
+    "category": "Image Generation",
+    "tags": [
+      "image-generation",
+      "art",
+      "design",
+      "text-to-image"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Prompt-based image creation",
+      "Visual exploration",
+      "Style variation"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Adobe Firefly",
+    "slug": "adobe-firefly",
+    "description": "Generative AI tools for creating and editing images and other creative assets in Adobe workflows.",
+    "websiteUrl": "https://firefly.adobe.com",
+    "category": "Image Generation",
+    "tags": [
+      "image-generation",
+      "photo-editing",
+      "design",
+      "adobe"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Generative image creation",
+      "Image editing",
+      "Creative workflow integration"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Leonardo AI",
+    "slug": "leonardo-ai",
+    "description": "Creative AI platform for generating images and visual assets for design and content creation.",
+    "websiteUrl": "https://leonardo.ai",
+    "category": "Image Generation",
+    "tags": [
+      "image-generation",
+      "design",
+      "game-assets",
+      "art"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Image generation",
+      "Visual asset creation",
+      "Style controls"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Ideogram",
+    "slug": "ideogram",
+    "description": "Image generation tool useful for designs that include typography, posters, and text-heavy visuals.",
+    "websiteUrl": "https://ideogram.ai",
+    "category": "Image Generation",
+    "tags": [
+      "image-generation",
+      "typography",
+      "posters",
+      "design",
+      "logos"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-based image creation",
+      "Text-in-image workflows",
+      "Design exploration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "FLUX",
+    "slug": "flux",
+    "description": "Family of image-generation models available through multiple official and third-party interfaces.",
+    "websiteUrl": "https://blackforestlabs.ai",
+    "category": "Image Generation",
+    "tags": [
+      "image-generation",
+      "models",
+      "open-weights",
+      "creative"
+    ],
+    "pricing": "unknown",
+    "features": [
+      "Text-to-image generation",
+      "Image model ecosystem"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Canva AI",
+    "slug": "canva-ai",
+    "description": "AI-assisted design tools inside Canva for presentations, social posts, graphics, and marketing assets.",
+    "websiteUrl": "https://www.canva.com",
+    "category": "Design",
+    "tags": [
+      "design",
+      "presentations",
+      "social-media",
+      "graphics",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Design templates",
+      "AI-assisted content creation",
+      "Presentation and social graphics"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Figma AI",
+    "slug": "figma-ai",
+    "description": "AI-assisted features in Figma for design exploration and supported product design workflows.",
+    "websiteUrl": "https://www.figma.com",
+    "category": "Design",
+    "tags": [
+      "ui-ux",
+      "design",
+      "prototyping",
+      "product-design"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Design workflow assistance",
+      "UI exploration",
+      "Prototype-related workflows"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Remove.bg",
+    "slug": "remove-bg",
+    "description": "Online tool that automatically removes image backgrounds.",
+    "websiteUrl": "https://www.remove.bg",
+    "category": "Image Editing",
+    "tags": [
+      "background-removal",
+      "photo-editing",
+      "product-photos",
+      "design"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Automatic background removal",
+      "Transparent image exports"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Clipdrop",
+    "slug": "clipdrop",
+    "description": "Suite of AI image tools for tasks such as cleanup, background removal, and image enhancement.",
+    "websiteUrl": "https://clipdrop.co",
+    "category": "Image Editing",
+    "tags": [
+      "photo-editing",
+      "background-removal",
+      "image-upscaling",
+      "design"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Image cleanup",
+      "Background removal",
+      "Image enhancement"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Runway",
+    "slug": "runway",
+    "description": "Generative video and creative editing platform for producing and modifying video content.",
+    "websiteUrl": "https://runwayml.com",
+    "category": "Video Generation",
+    "tags": [
+      "video-generation",
+      "video-editing",
+      "text-to-video",
+      "creative"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Generative video",
+      "Video editing tools",
+      "Creative production workflows"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Pika",
+    "slug": "pika",
+    "description": "AI video creation tool for generating and transforming short visual clips.",
+    "websiteUrl": "https://pika.art",
+    "category": "Video Generation",
+    "tags": [
+      "video-generation",
+      "text-to-video",
+      "image-to-video",
+      "social-media"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-based video creation",
+      "Image-to-video workflows",
+      "Video transformations"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Kling AI",
+    "slug": "kling-ai",
+    "description": "Generative video and image platform for creating visual content from prompts and references.",
+    "websiteUrl": "https://klingai.com",
+    "category": "Video Generation",
+    "tags": [
+      "video-generation",
+      "image-to-video",
+      "text-to-video",
+      "creative"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-based video generation",
+      "Image-to-video",
+      "Creative media generation"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Luma Dream Machine",
+    "slug": "luma-dream-machine",
+    "description": "Generative media tool for creating video from text and image prompts.",
+    "websiteUrl": "https://lumalabs.ai",
+    "category": "Video Generation",
+    "tags": [
+      "video-generation",
+      "text-to-video",
+      "image-to-video",
+      "creative"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-based video generation",
+      "Image-to-video workflows"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Synthesia",
+    "slug": "synthesia",
+    "description": "AI video platform for creating presenter-led videos using digital avatars and generated narration.",
+    "websiteUrl": "https://www.synthesia.io",
+    "category": "Video Generation",
+    "tags": [
+      "avatar-video",
+      "training",
+      "presentations",
+      "business-video"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "AI avatar presenters",
+      "Script-to-video",
+      "Training and explainer videos"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "HeyGen",
+    "slug": "heygen",
+    "description": "AI video creation platform for avatar videos, localization, and presenter-style content.",
+    "websiteUrl": "https://www.heygen.com",
+    "category": "Video Generation",
+    "tags": [
+      "avatar-video",
+      "translation",
+      "marketing",
+      "presentations"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Avatar videos",
+      "Video translation",
+      "Presenter-style content"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "OpusClip",
+    "slug": "opusclip",
+    "description": "AI video repurposing tool that finds highlights and turns long videos into short clips.",
+    "websiteUrl": "https://www.opus.pro",
+    "category": "Video Editing",
+    "tags": [
+      "shorts",
+      "video-editing",
+      "repurposing",
+      "social-media"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Highlight detection",
+      "Short clip creation",
+      "Social video repurposing"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Descript",
+    "slug": "descript",
+    "description": "Audio and video editor with transcript-based editing and AI-assisted production tools.",
+    "websiteUrl": "https://www.descript.com",
+    "category": "Video Editing",
+    "tags": [
+      "video-editing",
+      "podcasts",
+      "transcription",
+      "audio"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Transcript-based editing",
+      "Audio cleanup",
+      "Video and podcast production"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "ElevenLabs",
+    "slug": "elevenlabs",
+    "description": "AI audio platform for text-to-speech, voice generation, dubbing, and related audio workflows.",
+    "websiteUrl": "https://elevenlabs.io",
+    "category": "Audio",
+    "tags": [
+      "text-to-speech",
+      "voice",
+      "dubbing",
+      "audio",
+      "accessibility"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Text-to-speech",
+      "Voice generation",
+      "Dubbing and localization"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Suno",
+    "slug": "suno",
+    "description": "AI music generation tool for creating songs from text prompts and musical ideas.",
+    "websiteUrl": "https://suno.com",
+    "category": "Audio",
+    "tags": [
+      "music-generation",
+      "songs",
+      "audio",
+      "creative"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-based song creation",
+      "Music generation",
+      "Creative audio workflows"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Udio",
+    "slug": "udio",
+    "description": "AI music creation platform for generating and iterating on music from prompts.",
+    "websiteUrl": "https://www.udio.com",
+    "category": "Audio",
+    "tags": [
+      "music-generation",
+      "songs",
+      "audio",
+      "creative"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-based music generation",
+      "Music iteration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Adobe Podcast",
+    "slug": "adobe-podcast",
+    "description": "Audio tools for improving speech quality and supporting podcast recording workflows.",
+    "websiteUrl": "https://podcast.adobe.com",
+    "category": "Audio",
+    "tags": [
+      "audio-enhancement",
+      "podcasts",
+      "speech",
+      "recording"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Speech enhancement",
+      "Podcast recording assistance",
+      "Audio cleanup"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Whisper",
+    "slug": "whisper",
+    "description": "OpenAI speech recognition model for transcribing audio into text through supported implementations.",
+    "websiteUrl": "https://github.com/openai/whisper",
+    "category": "Transcription",
+    "tags": [
+      "speech-to-text",
+      "transcription",
+      "open-source",
+      "audio"
+    ],
+    "pricing": "open-source",
+    "features": [
+      "Audio transcription",
+      "Multilingual speech recognition"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Grammarly",
+    "slug": "grammarly",
+    "description": "Writing assistant for grammar, clarity, tone, and rewriting across supported apps.",
+    "websiteUrl": "https://www.grammarly.com",
+    "category": "Writing",
+    "tags": [
+      "grammar",
+      "proofreading",
+      "rewriting",
+      "email",
+      "writing"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Grammar assistance",
+      "Tone suggestions",
+      "Clarity and rewriting"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "QuillBot",
+    "slug": "quillbot",
+    "description": "Writing toolkit with paraphrasing, summarization, and grammar support.",
+    "websiteUrl": "https://quillbot.com",
+    "category": "Writing",
+    "tags": [
+      "paraphrasing",
+      "summarization",
+      "grammar",
+      "writing",
+      "students"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Paraphrasing",
+      "Summarization",
+      "Grammar checking"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "DeepL",
+    "slug": "deepl",
+    "description": "Machine translation and writing assistance for supported languages and document workflows.",
+    "websiteUrl": "https://www.deepl.com",
+    "category": "Writing",
+    "tags": [
+      "translation",
+      "languages",
+      "documents",
+      "writing"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Text translation",
+      "Document translation",
+      "Writing assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Jasper",
+    "slug": "jasper",
+    "description": "AI content platform focused on marketing copy, brand voice, and campaign workflows.",
+    "websiteUrl": "https://www.jasper.ai",
+    "category": "Marketing",
+    "tags": [
+      "marketing",
+      "copywriting",
+      "campaigns",
+      "brand-voice"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Marketing content generation",
+      "Brand voice workflows",
+      "Campaign support"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Copy.ai",
+    "slug": "copy-ai",
+    "description": "AI-powered platform for marketing content and supported go-to-market workflows.",
+    "websiteUrl": "https://www.copy.ai",
+    "category": "Marketing",
+    "tags": [
+      "marketing",
+      "copywriting",
+      "sales",
+      "campaigns"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Marketing copy",
+      "Sales content workflows",
+      "Content ideation"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Writesonic",
+    "slug": "writesonic",
+    "description": "AI content and search visibility platform for marketing teams and content creators.",
+    "websiteUrl": "https://writesonic.com",
+    "category": "Marketing",
+    "tags": [
+      "seo",
+      "marketing",
+      "content-writing",
+      "search"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Content generation",
+      "SEO-oriented workflows",
+      "Marketing assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Notion AI",
+    "slug": "notion-ai",
+    "description": "AI capabilities within Notion for writing, summarizing, searching workspace content, and organizing work.",
+    "websiteUrl": "https://www.notion.so/product/ai",
+    "category": "Productivity",
+    "tags": [
+      "notes",
+      "documents",
+      "summaries",
+      "workspace",
+      "project-management"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Writing assistance",
+      "Workspace Q&A",
+      "Summarization",
+      "Knowledge management"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Otter.ai",
+    "slug": "otter-ai",
+    "description": "Meeting assistant for recording, transcribing, summarizing, and extracting action items from conversations.",
+    "websiteUrl": "https://otter.ai",
+    "category": "Productivity",
+    "tags": [
+      "meetings",
+      "transcription",
+      "summaries",
+      "notes",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Meeting transcription",
+      "Meeting summaries",
+      "Action items"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Gamma",
+    "slug": "gamma",
+    "description": "AI tool for creating presentations, documents, and simple web-style pages from prompts.",
+    "websiteUrl": "https://gamma.app",
+    "category": "Presentations",
+    "tags": [
+      "presentations",
+      "slides",
+      "documents",
+      "design"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt-to-presentation",
+      "Document generation",
+      "Visual layout assistance"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Beautiful.ai",
+    "slug": "beautiful-ai",
+    "description": "Presentation software that helps create polished slide decks with automated layout assistance.",
+    "websiteUrl": "https://www.beautiful.ai",
+    "category": "Presentations",
+    "tags": [
+      "presentations",
+      "slides",
+      "design",
+      "business"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Slide creation",
+      "Automated layouts",
+      "Presentation templates"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Zapier",
+    "slug": "zapier",
+    "description": "Automation platform that connects apps and can use AI in supported workflow steps.",
+    "websiteUrl": "https://zapier.com",
+    "category": "Automation",
+    "tags": [
+      "automation",
+      "integrations",
+      "workflows",
+      "no-code"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "App integrations",
+      "Workflow automation",
+      "AI-assisted steps"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Make",
+    "slug": "make.com",
+    "description": "Visual automation platform for connecting services and building multi-step workflows.",
+    "websiteUrl": "https://www.make.com",
+    "category": "Automation",
+    "tags": [
+      "automation",
+      "integrations",
+      "workflows",
+      "no-code"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Visual workflow builder",
+      "App integrations",
+      "Multi-step automation"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "n8n",
+    "slug": "n8n",
+    "description": "Workflow automation platform for connecting APIs, services, and AI steps with flexible deployment options.",
+    "websiteUrl": "https://n8n.io",
+    "category": "Automation",
+    "tags": [
+      "automation",
+      "workflows",
+      "apis",
+      "self-hosted",
+      "ai-agents"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Workflow automation",
+      "API integrations",
+      "AI workflow building"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Zapier Agents",
+    "slug": "zapier-agents",
+    "description": "AI agent features for carrying out supported tasks across connected apps and workflows.",
+    "websiteUrl": "https://zapier.com/agents",
+    "category": "Automation",
+    "tags": [
+      "ai-agents",
+      "automation",
+      "integrations",
+      "workflows"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "AI-assisted app workflows",
+      "Connected app actions"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Hugging Face",
+    "slug": "hugging-face",
+    "description": "Platform for discovering, sharing, and working with machine learning models, datasets, and demos.",
+    "websiteUrl": "https://huggingface.co",
+    "category": "Developer Tools",
+    "tags": [
+      "machine-learning",
+      "models",
+      "datasets",
+      "open-source",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Model discovery",
+      "Dataset hosting",
+      "Demo apps",
+      "Developer collaboration"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "Replicate",
+    "slug": "replicate",
+    "description": "Platform for running machine learning models through hosted APIs without managing model infrastructure.",
+    "websiteUrl": "https://replicate.com",
+    "category": "Developer Tools",
+    "tags": [
+      "machine-learning",
+      "apis",
+      "image-generation",
+      "deployment"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Hosted model APIs",
+      "Model experimentation",
+      "Usage-based inference"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "OpenRouter",
+    "slug": "openrouter",
+    "description": "API platform providing a unified interface to access models from multiple AI providers.",
+    "websiteUrl": "https://openrouter.ai",
+    "category": "Developer Tools",
+    "tags": [
+      "llm-api",
+      "models",
+      "developer-tools",
+      "multi-model"
+    ],
+    "pricing": "unknown",
+    "features": [
+      "Unified model API",
+      "Provider selection",
+      "Usage-based model access"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "LangChain",
+    "slug": "langchain",
+    "description": "Developer framework for building applications that use language models and connect them to tools and data.",
+    "websiteUrl": "https://www.langchain.com",
+    "category": "Developer Tools",
+    "tags": [
+      "llm",
+      "framework",
+      "ai-agents",
+      "rag",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "LLM application framework",
+      "Tool integrations",
+      "Retrieval workflows"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Pinecone",
+    "slug": "pinecone",
+    "description": "Managed vector database commonly used for semantic search and retrieval-augmented AI applications.",
+    "websiteUrl": "https://www.pinecone.io",
+    "category": "Developer Tools",
+    "tags": [
+      "vector-database",
+      "semantic-search",
+      "rag",
+      "database"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Vector search",
+      "Embedding storage",
+      "AI retrieval infrastructure"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Phind",
+    "slug": "phind",
+    "description": "Search and answer tool oriented toward developers, technical questions, and programming research.",
+    "websiteUrl": "https://www.phind.com",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "developer-search",
+      "research",
+      "debugging"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Technical question answering",
+      "Developer-oriented search",
+      "Coding assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Aider",
+    "slug": "aider",
+    "description": "Open-source AI pair-programming tool that works with code repositories from the terminal.",
+    "websiteUrl": "https://aider.chat",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "open-source",
+      "terminal",
+      "git",
+      "pair-programming"
+    ],
+    "pricing": "open-source",
+    "features": [
+      "Terminal-based pair programming",
+      "Repository-aware edits",
+      "Git workflow support"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Continue",
+    "slug": "continue",
+    "description": "Open-source AI coding assistant for supported IDEs and customizable model connections.",
+    "websiteUrl": "https://www.continue.dev",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "open-source",
+      "ide",
+      "developer-tools"
+    ],
+    "pricing": "open-source",
+    "features": [
+      "IDE coding assistance",
+      "Model customization",
+      "Code completion"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "OpenAI API",
+    "slug": "openai-api",
+    "description": "Developer API for integrating OpenAI models and capabilities into applications.",
+    "websiteUrl": "https://platform.openai.com",
+    "category": "Developer Tools",
+    "tags": [
+      "api",
+      "llm",
+      "developer-tools",
+      "chatbot",
+      "embeddings"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Model API access",
+      "Application integration",
+      "Embeddings and tool calling"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Google AI Studio",
+    "slug": "google-ai-studio",
+    "description": "Web-based environment for experimenting with Google's generative AI models and prototyping API-powered apps.",
+    "websiteUrl": "https://aistudio.google.com",
+    "category": "Developer Tools",
+    "tags": [
+      "llm-api",
+      "prototyping",
+      "gemini",
+      "developer-tools"
+    ],
+    "pricing": "freemium",
+    "features": [
+      "Prompt experimentation",
+      "Model prototyping",
+      "API integration"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Claude Code",
+    "slug": "claude-code",
+    "description": "Agentic coding tool from Anthropic for working with codebases through terminal-based workflows.",
+    "websiteUrl": "https://www.anthropic.com/claude-code",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "terminal",
+      "ai-agents",
+      "developer-tools"
+    ],
+    "pricing": "paid",
+    "features": [
+      "Codebase exploration",
+      "Multi-file coding tasks",
+      "Terminal workflow assistance"
+    ],
+    "source": "curated",
+    "isFeatured": true,
+    "logoUrl": ""
+  },
+  {
+    "name": "OpenAI Codex",
+    "slug": "openai-codex",
+    "description": "OpenAI coding agent for delegating software engineering tasks and working with code repositories.",
+    "websiteUrl": "https://openai.com/codex",
+    "category": "Coding",
+    "tags": [
+      "coding",
+      "ai-agents",
+      "code-review",
+      "developer-tools"
+    ],
+    "pricing": "unknown",
+    "features": [
+      "Delegated coding tasks",
+      "Repository workflows",
+      "Software engineering assistance"
+    ],
+    "source": "curated",
+    "isFeatured": false,
+    "logoUrl": ""
+  }
+]
