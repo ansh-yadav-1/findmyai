@@ -1,24 +1,29 @@
-import express from 'express'
-import cors from 'cors'
-import dotenv from 'dotenv'
-import toolRouter from './routes/tool.routes.js'
-import authRouter from './routes/auth.routes.js'
-import collectionRouter from './routes/controller.routes.js'
+import express from "express";
+import cors from "cors";
+import dotenv from "dotenv";
+import toolRouter from "./routes/tool.routes.js";
+import authRouter from "./routes/auth.routes.js";
+import collectionRouter from "./routes/collection.routes.js";
 
+dotenv.config();
 
-dotenv.config()
+const app = express();
 
-const app = express()
+app.use(
+  cors({
+    origin: true,
+    credentials: true,
+  })
+);
+app.use(express.json());
 
-app.use(cors())
-app.use(express.json())
+app.get("/api/health", (req, res) => {
+  res.status(200).json({ status: "ok" });
+});
 
-app.get('/api/health', (req,res)=>{
-    res.status(200).json({status: 'ok'})
-})
-
-app.use('/api/tools',toolRouter);
-app.use('/api/auth', authRouter);
-app.use('/api/collection',collectionRouter);
+app.use("/api/tools", toolRouter);
+app.use("/api/auth", authRouter);
+app.use("/api/collections", collectionRouter);
+app.use("/api/collection", collectionRouter);
 
 export default app;

@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 import Collection from "../models/collection.model.js";
 import Tool from "../models/tool.model.js";
 
@@ -12,10 +13,24 @@ export const createCollection = async (req, res) => {
       });
     }
 
+    if (name.trim().length > 60) {
+      return res.status(400).json({
+        success: false,
+        message: "Collection name cannot exceed 60 characters",
+      });
+    }
+
     if (description !== undefined && typeof description !== "string") {
       return res.status(400).json({
         success: false,
         message: "Description must be a string",
+      });
+    }
+
+    if (description && description.trim().length > 250) {
+      return res.status(400).json({
+        success: false,
+        message: "Description cannot exceed 250 characters",
       });
     }
 
@@ -27,6 +42,7 @@ export const createCollection = async (req, res) => {
 
     return res.status(201).json({
       success: true,
+      message: "Collection created successfully",
       data: collection,
     });
   } catch (error) {
@@ -62,6 +78,43 @@ export const getMyCollections = async (req, res) => {
   }
 };
 
+export const getCollectionById = async (req, res) => {
+  try {
+    const { collectionId } = req.params;
+
+    if (!mongoose.Types.ObjectId.isValid(collectionId)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid collection ID",
+      });
+    }
+
+    const collection = await Collection.findOne({
+      _id: collectionId,
+      user: req.userId,
+    }).populate("tools");
+
+    if (!collection) {
+      return res.status(404).json({
+        success: false,
+        message: "Collection not found",
+      });
+    }
+
+    return res.status(200).json({
+      success: true,
+      data: collection,
+    });
+  } catch (error) {
+    console.error("Get collection failed:", error);
+
+    return res.status(500).json({
+      success: false,
+      message: "Failed to fetch collection",
+    });
+  }
+};
+
 export const addToolToCollection = async (req, res) => {
   try {
     const { collectionId } = req.params;
@@ -71,6 +124,16 @@ export const addToolToCollection = async (req, res) => {
       return res.status(400).json({
         success: false,
         message: "Tool ID is required",
+      });
+    }
+
+    if (
+      !mongoose.Types.ObjectId.isValid(collectionId) ||
+      !mongoose.Types.ObjectId.isValid(toolId)
+    ) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid collection or tool ID",
       });
     }
 
@@ -95,7 +158,7 @@ export const addToolToCollection = async (req, res) => {
       });
     }
 
-    if (collection.tools.some((id) => id.toString() === toolId)) {
+    if (collection.tools.some((id) => id.toString() === toolId.toString())) {
       return res.status(409).json({
         success: false,
         message: "Tool is already in this collection",
@@ -105,10 +168,12 @@ export const addToolToCollection = async (req, res) => {
     collection.tools.push(toolId);
     await collection.save();
 
+    const populatedCollection = await Collection.findById(collection._id).populate("tools");
+
     return res.status(200).json({
       success: true,
       message: "Tool added to collection",
-      data: collection,
+      data: populatedCollection,
     });
   } catch (error) {
     console.error("Add tool failed:", error);
@@ -131,6 +196,16 @@ export const removeToolFromCollection = async (req, res) => {
   try {
     const { collectionId, toolId } = req.params;
 
+    if (
+      !mongoose.Types.ObjectId.isValid(collectionId) ||
+      !mongoose.Types.ObjectId.isValid(toolId)
+    ) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid collection or tool ID",
+      });
+    }
+
     const collection = await Collection.findOne({
       _id: collectionId,
       user: req.userId,
@@ -144,7 +219,7 @@ export const removeToolFromCollection = async (req, res) => {
     }
 
     const toolIndex = collection.tools.findIndex(
-      (id) => id.toString() === toolId
+      (id) => id.toString() === toolId.toString()
     );
 
     if (toolIndex === -1) {
@@ -181,6 +256,13 @@ export const removeToolFromCollection = async (req, res) => {
 export const deleteCollection = async (req, res) => {
   try {
     const { collectionId } = req.params;
+
+    if (!mongoose.Types.ObjectId.isValid(collectionId)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid collection ID",
+      });
+    }
 
     const collection = await Collection.findOneAndDelete({
       _id: collectionId,
@@ -220,6 +302,13 @@ export const updateCollection = async (req, res) => {
     const { collectionId } = req.params;
     const { name, description } = req.body || {};
 
+    if (!mongoose.Types.ObjectId.isValid(collectionId)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid collection ID",
+      });
+    }
+
     if (
       name !== undefined &&
       (typeof name !== "string" || !name.trim())
@@ -230,6 +319,13 @@ export const updateCollection = async (req, res) => {
       });
     }
 
+    if (name && name.trim().length > 60) {
+      return res.status(400).json({
+        success: false,
+        message: "Collection name cannot exceed 60 characters",
+      });
+    }
+
     if (
       description !== undefined &&
       typeof description !== "string"
@@ -237,6 +333,13 @@ export const updateCollection = async (req, res) => {
       return res.status(400).json({
         success: false,
         message: "Description must be a string",
+      });
+    }
+
+    if (description && description.trim().length > 250) {
+      return res.status(400).json({
+        success: false,
+        message: "Description cannot exceed 250 characters",
       });
     }
 
@@ -267,7 +370,7 @@ export const updateCollection = async (req, res) => {
         returnDocument: "after",
         runValidators: true,
       }
-    );
+    ).populate("tools");
 
     if (!collection) {
       return res.status(404).json({

@@ -11,7 +11,14 @@ export const protect = (req, res, next) => {
       });
     }
 
-    const token = authHeader.split(" ")[1];
+    const token = authHeader.split(" ")[1]?.trim();
+
+    if (!token) {
+      return res.status(401).json({
+        success: false,
+        message: "Not authorized. Token missing.",
+      });
+    }
 
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
 

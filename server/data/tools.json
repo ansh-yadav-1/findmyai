@@ -22,7 +22,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128"
   },
   {
     "name": "Claude",
@@ -46,7 +46,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=claude.ai&sz=128"
   },
   {
     "name": "Google Gemini",
@@ -70,7 +70,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128"
   },
   {
     "name": "Microsoft Copilot",
@@ -92,7 +92,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128"
   },
   {
     "name": "Grok",
@@ -115,7 +115,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=grok.com&sz=128"
   },
   {
     "name": "DeepSeek",
@@ -138,7 +138,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=chat.deepseek.com&sz=128"
   },
   {
     "name": "Perplexity",
@@ -162,7 +162,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=perplexity.ai&sz=128"
   },
   {
     "name": "Meta AI",
@@ -184,7 +184,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=meta.ai&sz=128"
   },
   {
     "name": "Mistral Le Chat",
@@ -207,7 +207,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=chat.mistral.ai&sz=128"
   },
   {
     "name": "Poe",
@@ -230,7 +230,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=poe.com&sz=128"
   },
   {
     "name": "Character.AI",
@@ -252,7 +252,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=character.ai&sz=128"
   },
   {
     "name": "Duck.ai",
@@ -273,7 +273,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=duck.ai&sz=128"
   },
   {
     "name": "NotebookLM",
@@ -297,7 +297,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128"
   },
   {
     "name": "Elicit",
@@ -319,7 +319,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elicit.com&sz=128"
   },
   {
     "name": "Consensus",
@@ -342,7 +342,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=consensus.app&sz=128"
   },
   {
     "name": "scite",
@@ -364,7 +364,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=scite.ai&sz=128"
   },
   {
     "name": "ChatPDF",
@@ -386,7 +386,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=chatpdf.com&sz=128"
   },
   {
     "name": "Humata",
@@ -408,7 +408,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=humata.ai&sz=128"
   },
   {
     "name": "Cursor",
@@ -432,7 +432,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=cursor.com&sz=128"
   },
   {
     "name": "GitHub Copilot",
@@ -455,7 +455,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128"
   },
   {
     "name": "Windsurf",
@@ -477,7 +477,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=windsurf.com&sz=128"
   },
   {
     "name": "Replit",
@@ -500,7 +500,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=replit.com&sz=128"
   },
   {
     "name": "Lovable",
@@ -523,7 +523,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=lovable.dev&sz=128"
   },
   {
     "name": "v0",
@@ -546,7 +546,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=v0.dev&sz=128"
   },
   {
     "name": "Bolt.new",
@@ -568,7 +568,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=bolt.new&sz=128"
   },
   {
     "name": "Codeium",
@@ -590,7 +590,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=codeium.com&sz=128"
   },
   {
     "name": "Sourcegraph Cody",
@@ -612,7 +612,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=sourcegraph.com&sz=128"
   },
   {
     "name": "Amazon Q Developer",
@@ -635,7 +635,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=amazon.com&sz=128"
   },
   {
     "name": "Tabnine",
@@ -657,7 +657,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tabnine.com&sz=128"
   },
   {
     "name": "Blackbox AI",
@@ -679,7 +679,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=blackbox.ai&sz=128"
   },
   {
     "name": "ChatGPT for Data Analysis",
@@ -702,7 +702,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128"
   },
   {
     "name": "Julius AI",
@@ -725,7 +725,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=julius.ai&sz=128"
   },
   {
     "name": "Power BI Copilot",
@@ -747,7 +747,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128"
   },
   {
     "name": "Tableau AI",
@@ -769,7 +769,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tableau.com&sz=128"
   },
   {
     "name": "Rows",
@@ -791,7 +791,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=rows.com&sz=128"
   },
   {
     "name": "Akkio",
@@ -813,7 +813,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=akkio.com&sz=128"
   },
   {
     "name": "Midjourney",
@@ -835,7 +835,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=midjourney.com&sz=128"
   },
   {
     "name": "Adobe Firefly",
@@ -857,7 +857,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=adobe.com&sz=128"
   },
   {
     "name": "Leonardo AI",
@@ -879,7 +879,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=leonardo.ai&sz=128"
   },
   {
     "name": "Ideogram",
@@ -902,7 +902,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=ideogram.ai&sz=128"
   },
   {
     "name": "FLUX",
@@ -923,7 +923,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=blackforestlabs.ai&sz=128"
   },
   {
     "name": "Canva AI",
@@ -946,7 +946,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=canva.com&sz=128"
   },
   {
     "name": "Figma AI",
@@ -968,7 +968,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
   },
   {
     "name": "Remove.bg",
@@ -989,7 +989,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=remove.bg&sz=128"
   },
   {
     "name": "Clipdrop",
@@ -1011,7 +1011,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=clipdrop.co&sz=128"
   },
   {
     "name": "Runway",
@@ -1033,7 +1033,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=runwayml.com&sz=128"
   },
   {
     "name": "Pika",
@@ -1055,7 +1055,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=pika.art&sz=128"
   },
   {
     "name": "Kling AI",
@@ -1077,7 +1077,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=klingai.com&sz=128"
   },
   {
     "name": "Luma Dream Machine",
@@ -1098,7 +1098,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=lumalabs.ai&sz=128"
   },
   {
     "name": "Synthesia",
@@ -1120,7 +1120,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=synthesia.io&sz=128"
   },
   {
     "name": "HeyGen",
@@ -1142,7 +1142,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=heygen.com&sz=128"
   },
   {
     "name": "OpusClip",
@@ -1164,7 +1164,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=opus.pro&sz=128"
   },
   {
     "name": "Descript",
@@ -1186,7 +1186,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=descript.com&sz=128"
   },
   {
     "name": "ElevenLabs",
@@ -1209,7 +1209,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128"
   },
   {
     "name": "Suno",
@@ -1231,7 +1231,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=suno.com&sz=128"
   },
   {
     "name": "Udio",
@@ -1252,7 +1252,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=udio.com&sz=128"
   },
   {
     "name": "Adobe Podcast",
@@ -1274,7 +1274,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=adobe.com&sz=128"
   },
   {
     "name": "Whisper",
@@ -1295,7 +1295,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
   },
   {
     "name": "Grammarly",
@@ -1318,7 +1318,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=grammarly.com&sz=128"
   },
   {
     "name": "QuillBot",
@@ -1341,7 +1341,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=quillbot.com&sz=128"
   },
   {
     "name": "DeepL",
@@ -1363,7 +1363,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=deepl.com&sz=128"
   },
   {
     "name": "Jasper",
@@ -1385,7 +1385,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=jasper.ai&sz=128"
   },
   {
     "name": "Copy.ai",
@@ -1407,7 +1407,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=copy.ai&sz=128"
   },
   {
     "name": "Writesonic",
@@ -1429,7 +1429,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=writesonic.com&sz=128"
   },
   {
     "name": "Notion AI",
@@ -1453,7 +1453,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=notion.so&sz=128"
   },
   {
     "name": "Otter.ai",
@@ -1476,7 +1476,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=otter.ai&sz=128"
   },
   {
     "name": "Gamma",
@@ -1498,7 +1498,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=gamma.app&sz=128"
   },
   {
     "name": "Beautiful.ai",
@@ -1520,7 +1520,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=beautiful.ai&sz=128"
   },
   {
     "name": "Zapier",
@@ -1542,7 +1542,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=zapier.com&sz=128"
   },
   {
     "name": "Make",
@@ -1564,7 +1564,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=make.com&sz=128"
   },
   {
     "name": "n8n",
@@ -1587,7 +1587,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://avatars.githubusercontent.com/u/45487711?v=4"
   },
   {
     "name": "Zapier Agents",
@@ -1608,7 +1608,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=zapier.com&sz=128"
   },
   {
     "name": "Hugging Face",
@@ -1632,7 +1632,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=128"
   },
   {
     "name": "Replicate",
@@ -1654,7 +1654,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=replicate.com&sz=128"
   },
   {
     "name": "OpenRouter",
@@ -1676,7 +1676,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=openrouter.ai&sz=128"
   },
   {
     "name": "LangChain",
@@ -1699,7 +1699,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=langchain.com&sz=128"
   },
   {
     "name": "Pinecone",
@@ -1721,7 +1721,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=pinecone.io&sz=128"
   },
   {
     "name": "Phind",
@@ -1743,7 +1743,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://avatars.githubusercontent.com/u/144394874?v=4"
   },
   {
     "name": "Aider",
@@ -1766,7 +1766,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://aider.chat/assets/icons/apple-touch-icon.png"
   },
   {
     "name": "Continue",
@@ -1788,7 +1788,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=continue.dev&sz=128"
   },
   {
     "name": "OpenAI API",
@@ -1811,7 +1811,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
   },
   {
     "name": "Google AI Studio",
@@ -1833,7 +1833,7 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128"
   },
   {
     "name": "Claude Code",
@@ -1855,7 +1855,7 @@
     ],
     "source": "curated",
     "isFeatured": true,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128"
   },
   {
     "name": "OpenAI Codex",
@@ -1877,6 +1877,6 @@
     ],
     "source": "curated",
     "isFeatured": false,
-    "logoUrl": ""
+    "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
   }
 ]
