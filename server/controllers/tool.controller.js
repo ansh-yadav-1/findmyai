@@ -93,7 +93,6 @@ export const findToolsByTask = async (req, res) => {
         )
     );
 
-    // Gemini often returns phrases while tags and features are individual words.
     // Search both the phrase and its meaningful words so either form can match.
     const ignoredWords = new Set([
       "ai", "and", "the", "for", "from", "with", "into", "software",
