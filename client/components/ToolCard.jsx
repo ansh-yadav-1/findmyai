@@ -4,7 +4,6 @@ import { useAuth } from "../context/AuthContext";
 import SaveToCollectionModal from "./collections/SaveToCollectionModal";
 
 const ToolCard = (props) => {
-  // Support either single `tool` prop or spread individual props
   const tool = props.tool || {
     _id: props._id || props.id,
     name: props.name,
@@ -31,7 +30,6 @@ const ToolCard = (props) => {
     e.stopPropagation();
 
     if (!isAuthenticated) {
-      // Remember intended tool to save and intended page
       setPendingSaveTool(tool);
       navigate("/login", {
         state: {
@@ -58,8 +56,8 @@ const ToolCard = (props) => {
     try {
       setRemoving(true);
       await onRemove(tool._id || tool.id);
-    } catch (err) {
-      console.error("Failed to remove tool:", err);
+    } catch {
+      // Handled in caller
     } finally {
       setRemoving(false);
     }
@@ -68,15 +66,15 @@ const ToolCard = (props) => {
   const getPricingBadge = (pricing) => {
     switch (pricing?.toLowerCase()) {
       case "free":
-        return "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20";
+        return "bg-emerald-500/10 text-emerald-400 border border-emerald-500/30";
       case "freemium":
-        return "bg-sky-500/10 text-sky-400 border border-sky-500/20";
+        return "bg-teal-500/10 text-teal-300 border border-teal-500/30";
       case "paid":
-        return "bg-amber-500/10 text-amber-400 border border-amber-500/20";
+        return "bg-amber-500/10 text-amber-400 border border-amber-500/30";
       case "open-source":
-        return "bg-purple-500/10 text-purple-400 border border-purple-500/20";
+        return "bg-lime-500/10 text-lime-400 border border-lime-500/30";
       default:
-        return "bg-slate-800 text-slate-400 border border-slate-700";
+        return "bg-zinc-900 text-zinc-400 border border-zinc-800";
     }
   };
 
@@ -84,13 +82,13 @@ const ToolCard = (props) => {
 
   return (
     <>
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition flex flex-col justify-between group shadow-sm hover:shadow-md">
+      <div className="bg-[#0a0d0a] border border-zinc-800/90 hover:border-emerald-500/50 hover:shadow-[0_0_25px_rgba(16,185,129,0.12)] transition-all duration-300 rounded-2xl p-5 flex flex-col justify-between group">
         <div>
-          {/* Card Header: Logo, Tool Name & Category, Save/Remove Actions */}
+          {/* Card Top: Logo, Name, Category and Save/Remove Actions */}
           <div className="flex items-start justify-between gap-3 mb-3">
             <div className="flex items-center gap-3 min-w-0 flex-1">
-              {/* Tool Logo with Fallback Initial */}
-              <div className="w-10 h-10 rounded-xl bg-slate-800/90 border border-slate-700/80 p-1 flex items-center justify-center shrink-0 overflow-hidden shadow-inner">
+              {/* Tool Logo */}
+              <div className="w-10 h-10 rounded-xl bg-zinc-950 border border-zinc-800 p-1 flex items-center justify-center shrink-0 overflow-hidden shadow-inner group-hover:border-emerald-500/30 transition-colors">
                 {tool.logoUrl && !logoError ? (
                   <img
                     src={tool.logoUrl}
@@ -100,7 +98,7 @@ const ToolCard = (props) => {
                     loading="lazy"
                   />
                 ) : (
-                  <div className="w-full h-full bg-indigo-600/20 text-indigo-400 font-bold text-sm flex items-center justify-center rounded-lg">
+                  <div className="w-full h-full bg-emerald-500/10 text-emerald-400 font-bold text-xs flex items-center justify-center rounded-lg font-mono">
                     {tool.name ? tool.name.charAt(0).toUpperCase() : "AI"}
                   </div>
                 )}
@@ -111,7 +109,7 @@ const ToolCard = (props) => {
                 {toolId ? (
                   <Link
                     to={`/tools/${toolId}`}
-                    className="text-white text-base font-bold group-hover:text-indigo-400 transition block truncate"
+                    className="text-white text-base font-bold group-hover:text-emerald-400 transition-colors block truncate"
                   >
                     {tool.name}
                   </Link>
@@ -120,21 +118,21 @@ const ToolCard = (props) => {
                     {tool.name}
                   </h3>
                 )}
-                <span className="text-indigo-400 text-[11px] font-semibold uppercase tracking-wider block truncate">
+                <span className="text-emerald-400/90 text-[10px] font-mono uppercase tracking-wider block truncate">
                   {tool.category || "AI Tool"}
                 </span>
               </div>
             </div>
 
-            {/* Actions: Save / Bookmark & Remove */}
+            {/* Actions */}
             <div className="flex items-center gap-1.5 shrink-0">
               <button
                 type="button"
                 onClick={handleSaveClick}
-                className={`px-2.5 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5 ${
+                className={`px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer ${
                   isSavedInAny
-                    ? "bg-indigo-600/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-600/30"
-                    : "bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700/60"
+                    ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 shadow-[0_0_10px_rgba(16,185,129,0.2)]"
+                    : "bg-zinc-900/90 hover:bg-zinc-800 text-zinc-300 hover:text-white border border-zinc-800 hover:border-zinc-700"
                 }`}
                 title={
                   !isAuthenticated
@@ -147,8 +145,8 @@ const ToolCard = (props) => {
                 <svg
                   className={`w-3.5 h-3.5 ${
                     isSavedInAny
-                      ? "fill-indigo-400 text-indigo-400"
-                      : "text-slate-400"
+                      ? "fill-emerald-400 text-emerald-400"
+                      : "text-zinc-400"
                   }`}
                   fill={isSavedInAny ? "currentColor" : "none"}
                   viewBox="0 0 24 24"
@@ -169,7 +167,7 @@ const ToolCard = (props) => {
                   type="button"
                   onClick={handleRemove}
                   disabled={removing}
-                  className="p-1.5 text-red-400 hover:text-red-300 hover:bg-red-500/10 rounded-lg transition disabled:opacity-50"
+                  className="p-1.5 text-zinc-500 hover:text-red-400 hover:bg-red-950/30 rounded-lg transition disabled:opacity-50 cursor-pointer"
                   title="Remove from this collection"
                 >
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -181,16 +179,16 @@ const ToolCard = (props) => {
           </div>
 
           {/* Description */}
-          <p className="text-slate-400 text-xs mt-2 line-clamp-3 leading-relaxed">
+          <p className="text-zinc-400 text-xs mt-2 line-clamp-3 leading-relaxed">
             {tool.description || "No description provided."}
           </p>
         </div>
 
         {/* Card Bottom: Pricing & Prominent "Visit Site" Button */}
-        <div className="flex items-center justify-between gap-2 mt-5 pt-3 border-t border-slate-800/80">
+        <div className="flex items-center justify-between gap-2 mt-5 pt-3 border-t border-zinc-800/80">
           <div className="flex items-center gap-2">
             <span
-              className={`text-xs px-2.5 py-0.5 rounded-full font-medium capitalize ${getPricingBadge(
+              className={`text-[11px] font-mono px-2.5 py-0.5 rounded-full capitalize ${getPricingBadge(
                 tool.pricing
               )}`}
             >
@@ -200,7 +198,7 @@ const ToolCard = (props) => {
             {toolId && (
               <Link
                 to={`/tools/${toolId}`}
-                className="text-xs text-slate-400 hover:text-indigo-400 font-medium transition"
+                className="text-xs text-zinc-500 hover:text-emerald-400 font-medium transition"
               >
                 Details
               </Link>
@@ -213,7 +211,7 @@ const ToolCard = (props) => {
               href={tool.websiteUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600/15 hover:bg-indigo-600 text-indigo-300 hover:text-white border border-indigo-500/30 hover:border-indigo-600 text-xs font-medium transition shadow-sm"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-400/10 hover:bg-emerald-400 text-emerald-400 hover:text-black border border-emerald-500/30 hover:border-emerald-400 text-xs font-semibold transition-all duration-200 shadow-sm"
               onClick={(e) => e.stopPropagation()}
             >
               <span>Visit Site</span>

@@ -14,11 +14,11 @@ const Navbar = () => {
 
   const linkStyle = ({ isActive }) =>
     isActive
-      ? "text-white font-semibold transition"
-      : "text-slate-400 hover:text-white transition";
+      ? "text-emerald-400 font-semibold neon-glow-text transition"
+      : "text-zinc-400 hover:text-emerald-300 transition";
 
   const getInitials = (name) => {
-    if (!name) return "U";
+    if (!name) return "AI";
     return name
       .split(" ")
       .map((part) => part[0])
@@ -28,15 +28,16 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="w-full bg-slate-950/80 backdrop-blur-md sticky top-0 z-40 border-b border-slate-800">
+    <nav className="w-full bg-[#050505]/90 backdrop-blur-md sticky top-0 z-40 border-b border-zinc-800/80">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Brand Logo */}
-        <Link to="/discover" className="text-2xl font-bold text-white tracking-tight">
-          FindMyAI<span className="text-indigo-500">.</span>
+        <Link to="/discover" className="text-2xl font-black text-white tracking-tight flex items-center gap-1 group">
+          <span>FindMyAI</span>
+          <span className="text-emerald-400 group-hover:scale-125 transition-transform duration-200 neon-glow-text">.</span>
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-8 text-sm">
           <NavLink to="/discover" className={linkStyle}>
             Discover
           </NavLink>
@@ -55,19 +56,19 @@ const Navbar = () => {
         {/* Desktop Auth Controls */}
         <div className="hidden md:flex items-center gap-4">
           {isAuthenticated ? (
-            <div className="flex items-center gap-4">
-              <div className="flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800">
-                <div className="w-7 h-7 rounded-full bg-indigo-600 text-white flex items-center justify-center text-xs font-semibold">
+            <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-zinc-900/90 border border-emerald-900/40 shadow-sm">
+                <div className="w-7 h-7 rounded-full bg-emerald-400 text-black flex items-center justify-center text-xs font-black shadow-[0_0_10px_rgba(52,211,153,0.35)]">
                   {getInitials(user?.name)}
                 </div>
-                <span className="text-sm font-medium text-slate-200">
+                <span className="text-sm font-medium text-zinc-200">
                   {user?.name || "User"}
                 </span>
               </div>
 
               <button
                 onClick={handleLogout}
-                className="text-sm text-slate-400 hover:text-white px-3 py-2 rounded-lg hover:bg-slate-900 transition flex items-center gap-1.5"
+                className="text-xs text-zinc-400 hover:text-red-400 px-3 py-1.5 rounded-lg hover:bg-zinc-900 border border-transparent hover:border-zinc-800 transition flex items-center gap-1.5"
                 title="Sign out"
               >
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -80,14 +81,14 @@ const Navbar = () => {
             <div className="flex items-center gap-3">
               <Link
                 to="/login"
-                className="text-sm text-slate-300 hover:text-white px-4 py-2 rounded-lg transition"
+                className="text-sm text-zinc-300 hover:text-emerald-400 px-4 py-2 rounded-lg transition"
               >
                 Login
               </Link>
 
               <Link
                 to="/signup"
-                className="text-sm bg-indigo-600 hover:bg-indigo-500 text-white font-medium px-5 py-2 rounded-lg transition shadow-md shadow-indigo-600/20"
+                className="text-sm bg-emerald-400 hover:bg-emerald-300 text-black font-bold px-5 py-2 rounded-xl transition shadow-[0_0_15px_rgba(52,211,153,0.35)] hover:shadow-[0_0_22px_rgba(52,211,153,0.5)]"
               >
                 Sign up
               </Link>
@@ -99,7 +100,7 @@ const Navbar = () => {
         <div className="md:hidden flex items-center">
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="text-slate-400 hover:text-white p-2 rounded-lg"
+            className="text-zinc-400 hover:text-emerald-400 p-2 rounded-lg"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? (
@@ -117,7 +118,7 @@ const Navbar = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-slate-800 bg-slate-950 px-6 py-5 space-y-4">
+        <div className="md:hidden border-t border-zinc-800 bg-[#080808] px-6 py-5 space-y-4">
           <div className="flex flex-col space-y-3">
             <NavLink
               to="/discover"
@@ -146,16 +147,16 @@ const Navbar = () => {
             )}
           </div>
 
-          <div className="pt-4 border-t border-slate-800/80">
+          <div className="pt-4 border-t border-zinc-800">
             {isAuthenticated ? (
               <div className="space-y-3">
                 <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center text-xs font-semibold">
+                  <div className="w-8 h-8 rounded-full bg-emerald-400 text-black flex items-center justify-center text-xs font-black shadow-[0_0_10px_rgba(52,211,153,0.3)]">
                     {getInitials(user?.name)}
                   </div>
                   <div>
-                    <p className="text-sm font-medium text-white">{user?.name}</p>
-                    <p className="text-xs text-slate-400">{user?.email}</p>
+                    <p className="text-sm font-semibold text-white">{user?.name}</p>
+                    <p className="text-xs text-zinc-400 font-mono">{user?.email}</p>
                   </div>
                 </div>
 
@@ -177,7 +178,7 @@ const Navbar = () => {
                 <Link
                   to="/login"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="w-full text-center text-sm text-slate-300 hover:text-white py-2 rounded-lg bg-slate-900 border border-slate-800"
+                  className="w-full text-center text-sm text-zinc-300 hover:text-white py-2 rounded-xl bg-zinc-900 border border-zinc-800"
                 >
                   Login
                 </Link>
@@ -185,7 +186,7 @@ const Navbar = () => {
                 <Link
                   to="/signup"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="w-full text-center text-sm bg-indigo-600 hover:bg-indigo-500 text-white font-medium py-2.5 rounded-lg"
+                  className="w-full text-center text-sm bg-emerald-400 hover:bg-emerald-300 text-black font-bold py-2.5 rounded-xl shadow-[0_0_15px_rgba(52,211,153,0.3)]"
                 >
                   Sign up
                 </Link>

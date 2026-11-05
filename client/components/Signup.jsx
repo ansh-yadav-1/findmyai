@@ -51,10 +51,8 @@ const Signup = () => {
     try {
       setLoading(true);
       await register(name.trim(), email.trim().toLowerCase(), password);
-      // Seamlessly redirect to the originally intended destination
       navigate(from, { replace: true });
     } catch (err) {
-      console.error("Signup failed:", err);
       setError(
         err.response?.data?.message ||
         err.message ||
@@ -67,26 +65,32 @@ const Signup = () => {
 
   return (
     <div className="min-h-[calc(100vh-80px)] flex items-center justify-center px-4 py-12">
-      <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-xl">
+      <div className="w-full max-w-md bg-[#0a0d0a] border border-zinc-800 rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden">
+        {/* Subtle decorative glow */}
+        <div className="absolute top-0 right-0 w-48 h-48 bg-emerald-500/5 blur-[60px] pointer-events-none rounded-full" />
+
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-white tracking-tight">
-            Create an account
+          <span className="text-emerald-400 font-mono text-xs uppercase tracking-widest">
+            Registration
+          </span>
+          <h1 className="text-3xl font-black text-white tracking-tight mt-1">
+            Create account
           </h1>
-          <p className="text-slate-400 text-sm mt-2">
-            Save tools, create custom collections and organize your AI workflow
+          <p className="text-zinc-400 text-xs mt-2">
+            Build personal collections, bookmark tools, and save your workflows
           </p>
         </div>
 
         {error && (
-          <div className="mb-6 p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-sm">
+          <div className="mb-6 p-3 rounded-xl bg-red-950/40 border border-red-500/30 text-red-400 text-xs font-mono">
             {error}
           </div>
         )}
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-sm font-medium text-slate-300 mb-1.5">
-              Full name
+            <label className="block text-xs font-mono font-semibold text-zinc-300 uppercase tracking-wider mb-1.5">
+              Full Name
             </label>
             <input
               type="text"
@@ -95,28 +99,28 @@ const Signup = () => {
               placeholder="Alex Johnson"
               required
               autoComplete="name"
-              className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-white placeholder-slate-500 outline-none focus:border-indigo-500 transition"
+              className="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-white placeholder-zinc-600 outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 text-sm transition"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-slate-300 mb-1.5">
-              Email address
+            <label className="block text-xs font-mono font-semibold text-zinc-300 uppercase tracking-wider mb-1.5">
+              Email Address
             </label>
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="you@example.com"
+              placeholder="alex@system.io"
               required
               autoComplete="email"
-              className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-white placeholder-slate-500 outline-none focus:border-indigo-500 transition"
+              className="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-white placeholder-zinc-600 outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 text-sm transition"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-slate-300 mb-1.5">
-              Password (min. 8 characters)
+            <label className="block text-xs font-mono font-semibold text-zinc-300 uppercase tracking-wider mb-1.5">
+              Password (min. 8 chars)
             </label>
             <div className="relative">
               <input
@@ -126,12 +130,12 @@ const Signup = () => {
                 placeholder="••••••••"
                 required
                 autoComplete="new-password"
-                className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-white placeholder-slate-500 outline-none focus:border-indigo-500 transition pr-11"
+                className="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-white placeholder-zinc-600 outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 text-sm transition pr-11"
               />
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-slate-200"
+                className="absolute inset-y-0 right-0 pr-3 flex items-center text-zinc-500 hover:text-emerald-400 cursor-pointer"
                 aria-label={showPassword ? "Hide password" : "Show password"}
               >
                 {showPassword ? (
@@ -149,8 +153,8 @@ const Signup = () => {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-slate-300 mb-1.5">
-              Confirm password
+            <label className="block text-xs font-mono font-semibold text-zinc-300 uppercase tracking-wider mb-1.5">
+              Confirm Password
             </label>
             <div className="relative">
               <input
@@ -160,12 +164,12 @@ const Signup = () => {
                 placeholder="••••••••"
                 required
                 autoComplete="new-password"
-                className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-white placeholder-slate-500 outline-none focus:border-indigo-500 transition pr-11"
+                className="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-white placeholder-zinc-600 outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 text-sm transition pr-11"
               />
               <button
                 type="button"
                 onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                className="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-slate-200"
+                className="absolute inset-y-0 right-0 pr-3 flex items-center text-zinc-500 hover:text-emerald-400 cursor-pointer"
                 aria-label={showConfirmPassword ? "Hide password" : "Show password"}
               >
                 {showConfirmPassword ? (
@@ -185,25 +189,25 @@ const Signup = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-indigo-600 hover:bg-indigo-500 disabled:opacity-60 disabled:cursor-not-allowed text-white font-medium py-3 rounded-xl transition shadow-lg shadow-indigo-600/20 flex items-center justify-center gap-2 mt-2"
+            className="w-full bg-emerald-400 hover:bg-emerald-300 disabled:opacity-60 disabled:cursor-not-allowed text-black font-extrabold py-3.5 rounded-xl transition shadow-[0_0_20px_rgba(52,211,153,0.35)] flex items-center justify-center gap-2 mt-2 cursor-pointer"
           >
             {loading ? (
               <>
-                <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
-                <span>Creating account...</span>
+                <div className="w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin"></div>
+                <span>Creating credentials...</span>
               </>
             ) : (
-              "Sign up"
+              "Sign Up →"
             )}
           </button>
         </form>
 
-        <p className="text-center text-sm text-slate-400 mt-6">
+        <p className="text-center text-xs text-zinc-400 mt-6">
           Already have an account?{" "}
           <Link
             to="/login"
             state={{ from: location.state?.from }}
-            className="text-indigo-400 hover:text-indigo-300 font-medium underline"
+            className="text-emerald-400 hover:text-emerald-300 font-semibold underline"
           >
             Sign in
           </Link>

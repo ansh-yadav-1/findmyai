@@ -31,13 +31,12 @@ const ToolDirectory = () => {
 
         setTools(fetchedTools);
 
-        // Save catalogue for dropdown options
+        // Save complete catalogue for dropdown options
         if (!search && !category && !pricing) {
           setAllTools(fetchedTools);
         }
-      } catch (err) {
-        console.error("Failed to fetch tools:", err);
-        setError("Unable to load tools. Please try again.");
+      } catch {
+        setError("Unable to load tools. Please check connection.");
       } finally {
         setLoading(false);
       }
@@ -50,27 +49,39 @@ const ToolDirectory = () => {
 
   return (
     <section className="max-w-6xl mx-auto px-6 py-12">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-white">Explore AI Tools</h1>
-        <p className="text-slate-400 text-sm mt-1">
-          Browse, filter, and discover the best AI tools for your workflow
-        </p>
+      <div className="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span className="text-emerald-400 font-mono text-xs uppercase tracking-widest">
+            Complete Index
+          </span>
+          <h1 className="text-3xl md:text-4xl font-black text-white mt-1 tracking-tight">
+            Explore AI Tools
+          </h1>
+          <p className="text-zinc-400 text-sm mt-1">
+            Browse, filter, and discover verified tools across the AI ecosystem
+          </p>
+        </div>
+
+        <div className="px-3 py-1 rounded-full bg-zinc-900 border border-emerald-950/60 text-xs font-mono text-emerald-400 self-start md:self-auto flex items-center gap-2">
+          <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span>{loading ? "Scanning..." : `${tools.length} Tools Available`}</span>
+        </div>
       </div>
 
       {/* Search and filters */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
         <input
           type="text"
-          placeholder="Search AI tools..."
+          placeholder="Search by name, capability..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="p-3 rounded-xl bg-slate-900 border border-slate-700 text-white outline-none focus:border-indigo-500 text-sm placeholder-slate-500"
+          className="p-3 rounded-xl bg-[#0a0d0a] border border-zinc-800 text-white outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 text-sm placeholder-zinc-500 transition shadow-sm"
         />
 
         <select
           value={category}
           onChange={(e) => setCategory(e.target.value)}
-          className="p-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm outline-none focus:border-indigo-500"
+          className="p-3 rounded-xl bg-[#0a0d0a] border border-zinc-800 text-white text-sm outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 transition cursor-pointer"
         >
           <option value="">All Categories</option>
           {categories.map((cat) => (
@@ -83,9 +94,9 @@ const ToolDirectory = () => {
         <select
           value={pricing}
           onChange={(e) => setPricing(e.target.value)}
-          className="p-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm outline-none focus:border-indigo-500"
+          className="p-3 rounded-xl bg-[#0a0d0a] border border-zinc-800 text-white text-sm outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 transition cursor-pointer"
         >
-          <option value="">All Pricing</option>
+          <option value="">All Pricing Models</option>
           <option value="free">Free</option>
           <option value="freemium">Freemium</option>
           <option value="paid">Paid</option>
@@ -96,25 +107,19 @@ const ToolDirectory = () => {
         <select
           value={sort}
           onChange={(e) => setSort(e.target.value)}
-          className="p-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm outline-none focus:border-indigo-500"
+          className="p-3 rounded-xl bg-[#0a0d0a] border border-zinc-800 text-white text-sm outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 transition cursor-pointer"
         >
-          <option value="name">Name: A to Z</option>
-          <option value="-name">Name: Z to A</option>
+          <option value="name">Sort: A to Z</option>
+          <option value="-name">Sort: Z to A</option>
         </select>
       </div>
 
-      <div className="flex items-center justify-between mb-6">
-        <p className="text-slate-400 text-sm">
-          {loading ? "Loading tools..." : `${tools.length} tools found`}
-        </p>
-      </div>
-
-      {error && <p className="text-red-400 mb-6">{error}</p>}
+      {error && <p className="text-red-400 mb-6 font-mono text-sm">{error}</p>}
 
       {!loading && !error && tools.length === 0 && (
-        <div className="text-center py-16 bg-slate-900/50 border border-slate-800 rounded-2xl">
-          <p className="text-slate-300 font-medium">No tools found matching your criteria</p>
-          <p className="text-slate-500 text-xs mt-1">Try clearing your filters or search query</p>
+        <div className="text-center py-20 bg-[#0a0d0a] border border-zinc-800 rounded-2xl">
+          <p className="text-zinc-300 font-medium">No tools found matching your search</p>
+          <p className="text-zinc-500 text-xs mt-1">Try resetting the category filter or searching for broader terms</p>
         </div>
       )}
 

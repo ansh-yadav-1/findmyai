@@ -27,11 +27,9 @@ const TaskDiscovery = () => {
       setKeywords(response.keywords || []);
       setSearched(true);
     } catch (err) {
-      console.error("AI discovery failed:", err);
-
       setError(
         err.response?.data?.message ||
-        "Something went wrong. Please try again."
+        "Something went wrong while communicating with Gemini. Please try again."
       );
     } finally {
       setLoading(false);
@@ -41,37 +39,43 @@ const TaskDiscovery = () => {
   return (
     <section className="max-w-6xl mx-auto px-6 py-16">
       <div className="text-center mb-10">
-        <span className="text-indigo-400 font-medium text-sm">
-          AI-powered discovery
+        <span className="text-emerald-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-emerald-950/40 border border-emerald-500/30 inline-flex items-center gap-1.5 shadow-[0_0_12px_rgba(16,185,129,0.2)]">
+          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          AI-Powered Discovery Engine
         </span>
 
-        <h1 className="text-4xl md:text-5xl font-bold text-white mt-3 tracking-tight">
-          What do you want to accomplish?
+        <h1 className="text-4xl md:text-5xl font-black text-white mt-4 tracking-tight">
+          What do you want to{" "}
+          <span className="bg-gradient-to-r from-white via-emerald-200 to-emerald-400 bg-clip-text text-transparent neon-glow-text">
+            accomplish?
+          </span>
         </h1>
 
-        <p className="text-slate-400 mt-4 max-w-xl mx-auto text-sm md:text-base">
-          Describe your task in natural language. Our AI extracts core capabilities and finds the best tools for you.
+        <p className="text-zinc-400 mt-4 max-w-xl mx-auto text-sm md:text-base leading-relaxed">
+          Describe your task in natural language. Gemini extracts core capabilities and matches optimal tools instantly.
         </p>
       </div>
 
       <form onSubmit={handleSubmit} className="max-w-3xl mx-auto">
-        <textarea
-          value={task}
-          onChange={(e) => setTask(e.target.value)}
-          placeholder="Example: I want to convert long lecture recordings into notes and flashcards, and generate quizzes automatically..."
-          rows={3}
-          className="w-full p-5 rounded-2xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 outline-none focus:border-indigo-500 resize-none transition shadow-lg"
-        />
+        <div className="relative group">
+          <textarea
+            value={task}
+            onChange={(e) => setTask(e.target.value)}
+            placeholder="e.g. I want to convert 2-hour video lectures into flashcards, study notes, and generate quiz questions automatically..."
+            rows={3}
+            className="w-full p-5 rounded-2xl bg-[#0a0d0a] border border-zinc-800 text-white placeholder-zinc-600 outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/50 resize-none transition duration-200 shadow-2xl"
+          />
+        </div>
 
         <button
           type="submit"
           disabled={loading || !task.trim()}
-          className="mt-4 w-full bg-indigo-600 hover:bg-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed text-white font-medium py-3.5 rounded-xl transition shadow-lg shadow-indigo-600/20 flex items-center justify-center gap-2"
+          className="mt-4 w-full bg-emerald-400 hover:bg-emerald-300 disabled:opacity-50 disabled:cursor-not-allowed text-black font-extrabold py-3.5 rounded-xl transition-all duration-200 shadow-[0_0_20px_rgba(52,211,153,0.35)] hover:shadow-[0_0_30px_rgba(52,211,153,0.55)] flex items-center justify-center gap-2 cursor-pointer"
         >
           {loading ? (
             <>
-              <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
-              <span>Analyzing with Gemini...</span>
+              <div className="w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin"></div>
+              <span>Extracting capabilities with Gemini...</span>
             </>
           ) : (
             "Discover AI Tools →"
@@ -81,34 +85,37 @@ const TaskDiscovery = () => {
 
       {loading && (
         <div className="text-center mt-10">
-          <p className="text-indigo-400 text-sm animate-pulse">
-            Gemini is analyzing your task and matching capabilities...
+          <p className="text-emerald-400 text-sm font-mono animate-pulse neon-glow-text">
+            ⚡ Processing semantic intent and matching catalogue tools...
           </p>
         </div>
       )}
 
       {error && (
-        <div className="mt-8 max-w-xl mx-auto p-4 rounded-xl bg-red-500/10 border border-red-500/20 text-red-400 text-sm text-center">
+        <div className="mt-8 max-w-xl mx-auto p-4 rounded-xl bg-red-950/40 border border-red-500/30 text-red-400 text-sm text-center">
           {error}
         </div>
       )}
 
       {searched && (
         <div className="mt-14">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
-            <h2 className="text-2xl font-bold text-white">
-              Recommended Tools ({tools.length})
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-4 border-b border-zinc-800/80">
+            <h2 className="text-2xl font-bold text-white flex items-center gap-2">
+              <span>Matched Tools</span>
+              <span className="text-xs font-mono font-bold bg-emerald-400 text-black px-2 py-0.5 rounded-full">
+                {tools.length}
+              </span>
             </h2>
 
             {keywords.length > 0 && (
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs text-slate-400">Identified keywords:</span>
+                <span className="text-xs text-zinc-500 font-mono">Capabilities detected:</span>
                 {keywords.map((keyword, index) => (
                   <span
                     key={`${keyword}-${index}`}
-                    className="bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 px-2.5 py-0.5 rounded-full text-xs font-medium"
+                    className="bg-emerald-950/40 text-emerald-400 border border-emerald-500/30 px-2.5 py-0.5 rounded-md text-xs font-mono shadow-[0_0_8px_rgba(16,185,129,0.15)]"
                   >
-                    {keyword}
+                    #{keyword}
                   </span>
                 ))}
               </div>
@@ -116,12 +123,12 @@ const TaskDiscovery = () => {
           </div>
 
           {tools.length === 0 ? (
-            <div className="text-center py-12 bg-slate-900/50 border border-slate-800 rounded-2xl p-8">
-              <p className="text-slate-300 font-medium">
-                No matching tools found for that description
+            <div className="text-center py-16 bg-[#0a0d0a] border border-zinc-800 rounded-2xl p-8">
+              <p className="text-zinc-300 font-medium">
+                No matching tools found for that specific query.
               </p>
-              <p className="text-slate-500 text-xs mt-1">
-                Try describing your task with different terms or explore the full catalogue in Explore.
+              <p className="text-zinc-500 text-xs mt-1">
+                Try describing your goal with different keywords or explore the full catalogue.
               </p>
             </div>
           ) : (

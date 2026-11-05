@@ -24,11 +24,10 @@ const ToolDetail = () => {
         const res = await toolsAPI.getToolById(id);
         setTool(res.data);
       } catch (err) {
-        console.error("Failed to load tool details:", err);
         setError(
           err.response?.status === 404
-            ? "Tool not found."
-            : "Failed to load tool details. Please try again."
+            ? "Tool not found in catalogue."
+            : "Failed to load tool details."
         );
       } finally {
         setLoading(false);
@@ -57,23 +56,23 @@ const ToolDetail = () => {
   const getPricingBadge = (pricing) => {
     switch (pricing?.toLowerCase()) {
       case "free":
-        return "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20";
+        return "bg-emerald-500/10 text-emerald-400 border border-emerald-500/30";
       case "freemium":
-        return "bg-sky-500/10 text-sky-400 border border-sky-500/20";
+        return "bg-teal-500/10 text-teal-300 border border-teal-500/30";
       case "paid":
-        return "bg-amber-500/10 text-amber-400 border border-amber-500/20";
+        return "bg-amber-500/10 text-amber-400 border border-amber-500/30";
       case "open-source":
-        return "bg-purple-500/10 text-purple-400 border border-purple-500/20";
+        return "bg-lime-500/10 text-lime-400 border border-lime-500/30";
       default:
-        return "bg-slate-800 text-slate-400 border border-slate-700";
+        return "bg-zinc-900 text-zinc-400 border border-zinc-800";
     }
   };
 
   if (loading) {
     return (
-      <div className="max-w-4xl mx-auto px-6 py-16 flex flex-col items-center justify-center">
-        <div className="w-10 h-10 border-4 border-indigo-500/30 border-t-indigo-500 rounded-full animate-spin"></div>
-        <p className="text-slate-400 text-sm mt-4">Loading tool details...</p>
+      <div className="max-w-4xl mx-auto px-6 py-20 flex flex-col items-center justify-center">
+        <div className="w-10 h-10 border-4 border-emerald-500/20 border-t-emerald-400 rounded-full animate-spin"></div>
+        <p className="text-zinc-500 font-mono text-xs mt-4">Retrieving tool specifications...</p>
       </div>
     );
   }
@@ -81,18 +80,18 @@ const ToolDetail = () => {
   if (error || !tool) {
     return (
       <div className="max-w-2xl mx-auto px-6 py-20 text-center">
-        <div className="p-8 bg-slate-900 border border-slate-800 rounded-2xl">
+        <div className="p-8 bg-[#0a0d0a] border border-zinc-800 rounded-2xl">
           <h2 className="text-xl font-bold text-white mb-2">
             {error || "Tool Not Found"}
           </h2>
-          <p className="text-slate-400 text-sm mb-6">
-            The AI tool you are looking for may have been moved or does not exist.
+          <p className="text-zinc-400 text-sm mb-6">
+            The AI tool record you requested does not exist or has been modified.
           </p>
           <Link
             to="/explore"
-            className="inline-block bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium px-5 py-2.5 rounded-xl transition"
+            className="inline-block bg-emerald-400 hover:bg-emerald-300 text-black text-sm font-bold px-5 py-2.5 rounded-xl transition shadow-[0_0_15px_rgba(52,211,153,0.3)]"
           >
-            ← Back to Explore
+            ← Return to Explore
           </Link>
         </div>
       </div>
@@ -104,7 +103,7 @@ const ToolDetail = () => {
       {/* Back navigation */}
       <button
         onClick={() => navigate(-1)}
-        className="text-slate-400 hover:text-white text-sm flex items-center gap-1.5 mb-8 transition"
+        className="text-zinc-400 hover:text-emerald-400 text-sm flex items-center gap-1.5 mb-8 transition font-medium cursor-pointer"
       >
         <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
@@ -112,12 +111,15 @@ const ToolDetail = () => {
         <span>Back</span>
       </button>
 
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-xl">
+      <div className="bg-[#0a0d0a] border border-zinc-800/90 rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden">
+        {/* Subtle decorative glow */}
+        <div className="absolute top-0 right-0 w-64 h-64 bg-emerald-500/5 blur-[80px] pointer-events-none rounded-full" />
+
         {/* Header section */}
-        <div className="flex flex-col md:flex-row md:items-start justify-between gap-6 pb-6 border-b border-slate-800">
+        <div className="flex flex-col md:flex-row md:items-start justify-between gap-6 pb-6 border-b border-zinc-800/80">
           <div className="flex items-start gap-4">
             {/* Tool Brand Logo */}
-            <div className="w-14 h-14 rounded-2xl bg-slate-800 border border-slate-700 p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-md">
+            <div className="w-14 h-14 rounded-2xl bg-zinc-950 border border-zinc-800 p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-inner">
               {tool.logoUrl && !logoError ? (
                 <img
                   src={tool.logoUrl}
@@ -126,19 +128,19 @@ const ToolDetail = () => {
                   onError={() => setLogoError(true)}
                 />
               ) : (
-                <div className="w-full h-full bg-indigo-600/20 text-indigo-400 font-bold text-xl flex items-center justify-center rounded-xl">
+                <div className="w-full h-full bg-emerald-500/10 text-emerald-400 font-bold text-xl flex items-center justify-center rounded-xl font-mono">
                   {tool.name ? tool.name.charAt(0).toUpperCase() : "AI"}
                 </div>
               )}
             </div>
 
             <div>
-              <div className="flex flex-wrap items-center gap-3 mb-1.5">
-                <span className="text-indigo-400 text-xs font-semibold uppercase tracking-wider">
+              <div className="flex flex-wrap items-center gap-2.5 mb-1.5">
+                <span className="text-emerald-400 font-mono text-[11px] font-semibold uppercase tracking-wider">
                   {tool.category || "AI Tool"}
                 </span>
                 <span
-                  className={`text-xs px-2.5 py-0.5 rounded-full font-medium capitalize ${getPricingBadge(
+                  className={`text-[10px] font-mono px-2.5 py-0.5 rounded-full capitalize ${getPricingBadge(
                     tool.pricing
                   )}`}
                 >
@@ -146,7 +148,7 @@ const ToolDetail = () => {
                 </span>
               </div>
 
-              <h1 className="text-3xl font-extrabold text-white tracking-tight">
+              <h1 className="text-3xl md:text-4xl font-black text-white tracking-tight">
                 {tool.name}
               </h1>
             </div>
@@ -157,14 +159,14 @@ const ToolDetail = () => {
             <button
               type="button"
               onClick={handleSaveClick}
-              className={`px-4 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-2 ${
+              className={`px-4 py-2.5 rounded-xl text-xs font-semibold transition-all duration-200 flex items-center gap-2 cursor-pointer ${
                 isSaved
-                  ? "bg-indigo-600/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-600/30"
-                  : "bg-slate-800 hover:bg-slate-700 text-white border border-slate-700"
+                  ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 shadow-[0_0_12px_rgba(16,185,129,0.2)]"
+                  : "bg-zinc-900 hover:bg-zinc-800 text-white border border-zinc-800"
               }`}
             >
               <svg
-                className={`w-4 h-4 ${isSaved ? "fill-indigo-400 text-indigo-400" : "text-slate-300"}`}
+                className={`w-4 h-4 ${isSaved ? "fill-emerald-400 text-emerald-400" : "text-zinc-400"}`}
                 fill={isSaved ? "currentColor" : "none"}
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -184,7 +186,7 @@ const ToolDetail = () => {
                 href={tool.websiteUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium px-5 py-2.5 rounded-xl transition flex items-center gap-2 shadow-lg shadow-indigo-600/20"
+                className="bg-emerald-400 hover:bg-emerald-300 text-black text-xs font-bold px-5 py-2.5 rounded-xl transition shadow-[0_0_20px_rgba(52,211,153,0.35)] flex items-center gap-2"
               >
                 <span>Visit Website</span>
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -196,28 +198,28 @@ const ToolDetail = () => {
         </div>
 
         {/* Description */}
-        <div className="py-6 border-b border-slate-800">
-          <h2 className="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-3">
-            About {tool.name}
+        <div className="py-6 border-b border-zinc-800/80">
+          <h2 className="text-xs font-mono font-semibold text-zinc-400 uppercase tracking-widest mb-3">
+            System Overview
           </h2>
-          <p className="text-slate-300 text-base leading-relaxed">
+          <p className="text-zinc-300 text-base leading-relaxed">
             {tool.description || "No description available for this tool."}
           </p>
         </div>
 
         {/* Key Features */}
         {tool.features && tool.features.length > 0 && (
-          <div className="py-6 border-b border-slate-800">
-            <h2 className="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-4">
-              Key Features
+          <div className="py-6 border-b border-zinc-800/80">
+            <h2 className="text-xs font-mono font-semibold text-zinc-400 uppercase tracking-widest mb-4">
+              Core Capabilities
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {tool.features.map((feature, idx) => (
                 <div
                   key={idx}
-                  className="flex items-start gap-2.5 text-slate-300 text-sm"
+                  className="flex items-start gap-3 text-zinc-300 text-sm p-2 rounded-lg bg-zinc-950/40 border border-zinc-900"
                 >
-                  <div className="w-5 h-5 rounded-full bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
                     <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                     </svg>
@@ -232,14 +234,14 @@ const ToolDetail = () => {
         {/* Tags / Keywords */}
         {tool.tags && tool.tags.length > 0 && (
           <div className="pt-6">
-            <h2 className="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-3">
-              Tags & Capabilities
+            <h2 className="text-xs font-mono font-semibold text-zinc-400 uppercase tracking-widest mb-3">
+              Tags & Taxonomies
             </h2>
             <div className="flex flex-wrap gap-2">
               {tool.tags.map((tag, idx) => (
                 <span
                   key={idx}
-                  className="bg-slate-800/80 text-slate-300 border border-slate-700/80 px-3 py-1 rounded-lg text-xs"
+                  className="bg-zinc-950 text-zinc-400 border border-zinc-800 px-3 py-1 rounded-lg text-xs font-mono"
                 >
                   #{tag}
                 </span>

@@ -8,8 +8,8 @@ const ProtectedRoute = ({ children }) => {
   if (loading) {
     return (
       <div className="min-h-[60vh] flex flex-col items-center justify-center">
-        <div className="w-10 h-10 border-4 border-indigo-500/30 border-t-indigo-500 rounded-full animate-spin"></div>
-        <p className="text-slate-400 text-sm mt-4">Verifying session...</p>
+        <div className="w-10 h-10 border-4 border-emerald-500/20 border-t-emerald-400 rounded-full animate-spin"></div>
+        <p className="text-zinc-500 font-mono text-xs mt-4">Verifying session tokens...</p>
       </div>
     );
   }
