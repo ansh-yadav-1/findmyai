@@ -7,14 +7,15 @@ import SaveToCollectionModal from "../collections/SaveToCollectionModal";
 const ToolDetail = () => {
   const { id } = useParams();
   const navigate = useNavigate();
-  const { isAuthenticated, setPendingSaveTool } = useAuth();
+  const { isAuthenticated, setPendingSaveTool, savedToolIds } = useAuth();
 
   const [tool, setTool] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [isSaved, setIsSaved] = useState(false);
   const [logoError, setLogoError] = useState(false);
+
+  const isSaved = Boolean(id && savedToolIds.includes(id.toString()));
 
   useEffect(() => {
     const fetchTool = async () => {
@@ -257,7 +258,6 @@ const ToolDetail = () => {
           tool={tool}
           isOpen={isModalOpen}
           onClose={() => setIsModalOpen(false)}
-          onSaveSuccess={() => setIsSaved(true)}
         />
       )}
     </div>

@@ -17,12 +17,16 @@ const ToolCard = (props) => {
   };
 
   const { onRemove } = props;
-  const { isAuthenticated, setPendingSaveTool } = useAuth();
+  const { isAuthenticated, setPendingSaveTool, savedToolIds } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
 
+  const toolId = tool._id || tool.id;
+  const isSavedInAny = Boolean(
+    props.isSaved || (toolId && savedToolIds.includes(toolId.toString()))
+  );
+
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [isSavedInAny, setIsSavedInAny] = useState(props.isSaved || false);
   const [removing, setRemoving] = useState(false);
   const [logoError, setLogoError] = useState(false);
 
@@ -43,10 +47,8 @@ const ToolCard = (props) => {
     setIsModalOpen(true);
   };
 
-  const handleSaveSuccess = (colId, updatedCol) => {
-    if (updatedCol) {
-      setIsSavedInAny(true);
-    }
+  const handleSaveSuccess = () => {
+    // Global savedToolIds updates via SaveToCollectionModal
   };
 
   const handleRemove = async (e) => {
@@ -78,7 +80,6 @@ const ToolCard = (props) => {
     }
   };
 
-  const toolId = tool._id || tool.id;
 
   return (
     <>
@@ -186,9 +187,9 @@ const ToolCard = (props) => {
 
         {/* Card Bottom: Pricing & Prominent "Visit Site" Button */}
         <div className="flex items-center justify-between gap-2 mt-5 pt-3 border-t border-zinc-800/80">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 min-w-0">
             <span
-              className={`text-[11px] font-mono px-2.5 py-0.5 rounded-full capitalize ${getPricingBadge(
+              className={`text-[10px] font-mono px-2 py-0.5 rounded-full capitalize whitespace-nowrap ${getPricingBadge(
                 tool.pricing
               )}`}
             >
@@ -198,7 +199,7 @@ const ToolCard = (props) => {
             {toolId && (
               <Link
                 to={`/tools/${toolId}`}
-                className="text-xs text-zinc-500 hover:text-emerald-400 font-medium transition"
+                className="text-xs text-zinc-500 hover:text-emerald-400 font-medium transition whitespace-nowrap"
               >
                 Details
               </Link>
@@ -211,7 +212,7 @@ const ToolCard = (props) => {
               href={tool.websiteUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-400/10 hover:bg-emerald-400 text-emerald-400 hover:text-black border border-emerald-500/30 hover:border-emerald-400 text-xs font-semibold transition-all duration-200 shadow-sm"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-400/10 hover:bg-emerald-400 text-emerald-400 hover:text-black border border-emerald-500/30 hover:border-emerald-400 text-xs font-semibold transition-all duration-200 shadow-sm whitespace-nowrap shrink-0"
               onClick={(e) => e.stopPropagation()}
             >
               <span>Visit Site</span>

@@ -40,7 +40,7 @@ const tools = await Tool.find(filter).sort(sortBy);
       count: tools.length,
       data: tools,
     });
-  } catch (error) {
+  } catch {
     res.status(500).json({
       success: false,
       message: "Failed to fetch tools",
@@ -63,7 +63,7 @@ export const getToolById = async (req, res) => {
       success: true,
       data: tool,
     });
-  } catch (error) {
+  } catch {
     res.status(400).json({
       success: false,
       message: "Invalid tool ID",

@@ -1,8 +1,10 @@
 import { useState, useEffect, useCallback } from "react";
 import { Link } from "react-router-dom";
 import { collectionsAPI } from "../../services/api";
+import { useAuth } from "../../context/useAuth";
 
 const Collections = () => {
+  const { refreshSavedTools } = useAuth();
   const [collections, setCollections] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -120,6 +122,7 @@ const Collections = () => {
       setDeletingId(colId);
       await collectionsAPI.deleteCollection(colId);
       setCollections((prev) => prev.filter((c) => c._id !== colId));
+      await refreshSavedTools();
     } catch (err) {
       alert(err.response?.data?.message || "Failed to delete collection.");
     } finally {

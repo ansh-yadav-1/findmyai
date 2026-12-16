@@ -25,7 +25,7 @@ export const protect = (req, res, next) => {
     req.userId = decoded.userId;
 
     next();
-  } catch (error) {
+  } catch {
     return res.status(401).json({
       success: false,
       message: "Invalid or expired token",

@@ -21,7 +21,6 @@ const runTests = async () => {
   const testPassword = "Password123!";
 
   let user1Token = "";
-  let user1Id = "";
   let user2Token = "";
   let createdCollectionId = "";
   let sampleToolId = "";
@@ -55,8 +54,7 @@ const runTests = async () => {
     });
     const regData = await regRes.json();
     user1Token = regData.token;
-    user1Id = regData.user?.id;
-    record("Registration of User 1", regRes.status === 201 && !!user1Token && regData.user?.email === testUser1Email, `Status: ${regRes.status}`);
+    record("Registration of User 1", regRes.status === 201 && !!user1Token && !!regData.user?.id && regData.user?.email === testUser1Email, `Status: ${regRes.status}`);
 
     // 3. Duplicate registration rejection
     const dupRes = await fetch(`${baseUrl}/auth/register`, {

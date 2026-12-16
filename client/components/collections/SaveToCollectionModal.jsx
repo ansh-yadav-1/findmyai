@@ -1,7 +1,9 @@
 import { useState, useEffect, useCallback } from "react";
 import { collectionsAPI } from "../../services/api";
+import { useAuth } from "../../context/useAuth";
 
 const SaveToCollectionModal = ({ tool, isOpen, onClose, onSaveSuccess }) => {
+  const { refreshSavedTools } = useAuth();
   const [collections, setCollections] = useState([]);
   const [loading, setLoading] = useState(true);
   const [savingId, setSavingId] = useState(null);
@@ -72,6 +74,8 @@ const SaveToCollectionModal = ({ tool, isOpen, onClose, onSaveSuccess }) => {
         prev.map((c) => (c._id === collectionId ? res.data : c))
       );
 
+      await refreshSavedTools();
+
       if (onSaveSuccess) {
         onSaveSuccess(collectionId, res.data);
       }
@@ -113,6 +117,8 @@ const SaveToCollectionModal = ({ tool, isOpen, onClose, onSaveSuccess }) => {
           return c;
         })
       );
+
+      await refreshSavedTools();
 
       if (onSaveSuccess) {
         onSaveSuccess(collectionId, null);
@@ -166,6 +172,8 @@ const SaveToCollectionModal = ({ tool, isOpen, onClose, onSaveSuccess }) => {
       setShowCreate(false);
       setNewColName("");
       setNewColDesc("");
+
+      await refreshSavedTools();
 
       if (onSaveSuccess) {
         onSaveSuccess(newCollection._id, addRes.data);

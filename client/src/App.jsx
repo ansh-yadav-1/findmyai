@@ -1,5 +1,6 @@
-import { BrowserRouter, Routes, Route, Navigate, Link } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, Link, useLocation } from "react-router-dom";
 import { AuthProvider } from "../context/AuthContext";
+import { useAuth } from "../context/useAuth";
 
 import Navbar from "../components/Navbar";
 import TaskDiscovery from "../components/TaskDiscovery";
@@ -7,10 +8,34 @@ import ToolDirectory from "../components/ToolDirectory";
 import ToolDetail from "../components/tools/ToolDetail";
 import Collections from "../components/collections/Collections";
 import CollectionDetail from "../components/collections/CollectionDetail";
+import SaveToCollectionModal from "../components/collections/SaveToCollectionModal";
 import Login from "../components/Login";
 import Signup from "../components/Signup";
 import ProtectedRoute from "../components/ProtectedRoute";
 import PublicOnlyRoute from "../components/PublicOnlyRoute";
+
+const PendingSaveHandler = () => {
+  const { isAuthenticated, pendingSaveTool, setPendingSaveTool } = useAuth();
+  const location = useLocation();
+
+  // Do not pop up over auth routes; wait until redirect settles on app route
+  if (
+    !isAuthenticated ||
+    !pendingSaveTool ||
+    location.pathname === "/login" ||
+    location.pathname === "/signup"
+  ) {
+    return null;
+  }
+
+  return (
+    <SaveToCollectionModal
+      tool={pendingSaveTool}
+      isOpen={true}
+      onClose={() => setPendingSaveTool(null)}
+    />
+  );
+};
 
 const NotFound = () => (
   <div className="min-h-[calc(100vh-80px)] flex items-center justify-center px-6 py-16 text-center">
@@ -41,6 +66,7 @@ const App = () => {
           <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[350px] bg-emerald-500/5 blur-[120px] pointer-events-none rounded-full -z-10" />
 
           <Navbar />
+          <PendingSaveHandler />
 
           <main className="flex-1">
             <Routes>

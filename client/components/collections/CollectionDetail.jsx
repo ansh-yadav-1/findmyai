@@ -1,11 +1,13 @@
 import { useState, useEffect, useCallback } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { collectionsAPI } from "../../services/api";
+import { useAuth } from "../../context/useAuth";
 import ToolCard from "../ToolCard";
 
 const CollectionDetail = () => {
   const { id } = useParams();
   const navigate = useNavigate();
+  const { refreshSavedTools } = useAuth();
 
   const [collection, setCollection] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -50,6 +52,7 @@ const CollectionDetail = () => {
         ...prev,
         tools: prev.tools.filter((t) => (t._id || t) !== toolId),
       }));
+      await refreshSavedTools();
     } catch (err) {
       alert(err.response?.data?.message || "Failed to remove tool.");
     }
@@ -91,6 +94,7 @@ const CollectionDetail = () => {
 
     try {
       await collectionsAPI.deleteCollection(id);
+      await refreshSavedTools();
       navigate("/collections", { replace: true });
     } catch (err) {
       alert(err.response?.data?.message || "Failed to delete collection.");
